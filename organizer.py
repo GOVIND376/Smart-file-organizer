@@ -1,6 +1,6 @@
 from mover import organize_folder,undo_last_move
 
-if _name_=="_main_":
+if __name__=="_main_":
     print("Smart Flie Organizer")
     print(" Organize Folder")
     print("Undo Last Move")
